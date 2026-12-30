@@ -1,0 +1,22 @@
+title: Omkar | Data Engineer & Analyst
+description: Data Engineering portfolio, Databricks medallion pipelines, SQL, data modeling notes, and technical blog.
+url: "https://omhjog-prog.github.io"
+baseurl: ""
+
+author:
+  name: Omkar
+  github: https://github.com/omhjog-prog
+
+permalink: /blog/:title/
+markdown: kramdown
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+header_pages:
+  - index.md
+  - blog.md
+  - about.md
