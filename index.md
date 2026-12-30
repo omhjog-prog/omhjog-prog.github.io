@@ -27,7 +27,7 @@ title: Home
     <li><strong>Business output:</strong> Executive dashboard plus an automated HTML/CSV lead digest surfacing ~198 high-value permits (~$532M declared value) over a 30-day window.</li>
   </ul>
   <p>
-    <a href="https://github.com/omhjog-prog/databricks-medallion-margin-audit" target="_blank" rel="noopener">View Repository →</a>
+    <a href="https://github.com/omhjog-prog/vancouver-civic-lakehouse" target="_blank" rel="noopener">View Repository →</a>
     &nbsp;&bull;&nbsp;
     <a href="{{ '/blog/metro-vancouver-databricks-pipeline/' | relative_url }}">Read Case Study →</a>
   </p>

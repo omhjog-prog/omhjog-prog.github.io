@@ -30,4 +30,4 @@ Two choices I'm glad I made:
 ## 4. Turning tables into something useful
 Beyond a Databricks dashboard, I added an automated task (`gold_recent_leads`) to the 7-task daily Asset Bundle DAG. Every morning at 07:00 UTC, it produces a clean HTML + CSV digest of newly issued commercial TI, multiplex, and demolition permits — **~198 high-value leads (~$532M declared value)** in a 30-day window.
 
-Code: [databricks-medallion-margin-audit](https://github.com/omhjog-prog/databricks-medallion-margin-audit)
+Code: [vancouver-civic-lakehouse](https://github.com/omhjog-prog/vancouver-civic-lakehouse)
